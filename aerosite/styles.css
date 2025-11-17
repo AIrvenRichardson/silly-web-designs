@@ -15,6 +15,21 @@ body {
     right: 0;
 }
 
+.footer {
+    position:fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    background: linear-gradient(to top, rgba(0,0,0,0.8) 60%, rgba(255,255,255,0.8));
+    border: none 1px #000000;
+    /*box-shadow: 10px 5px 5px rgba(0,0,0,0.3);*/
+    -webkit-box-shadow: 0 0 10px white;
+            box-shadow: 0 0 10px white;
+    padding: 0px 10px 10px 10px;
+    color: white;
+
+}
+
 .maincol
 {
     display : flex;
@@ -47,6 +62,18 @@ body {
 .boxtext {
     overflow-wrap: break-word;
     margin: 0;
+}
+
+.boxtop {
+    display: flex;
+    justify-content: space-between;
+    padding: 0px;
+    margin: 0px 0px 0px 0px;
+}
+
+.boxtitle {
+    margin: 0px 0px 0px 0px;
+    padding: 10px 0px 0px 10px;
 }
 
 .boxhead {
